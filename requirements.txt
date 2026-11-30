@@ -1,0 +1,14 @@
+
+# Core scientific computing
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+h5py==3.14.0
+
+# Deep learning
+# Install the appropriate PyTorch build for your CUDA environment separately.
+# The experiment used PyTorch 2.14.1+cu130.
+
+# Visualization
+matplotlib
+Pillow
