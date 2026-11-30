@@ -1,11 +1,13 @@
 cff-version: 1.2.0
-message: "Please cite this project when using or building upon its original software."
+message: "Please cite this research software using the DOI below."
 title: "Development and Evaluation of a Convolutional Neural Network for Histopathological Tumour Detection Using the PatchCamelyon Dataset"
 type: software
 authors:
   - family-names: Janti
     given-names: Saikumar
 repository-code: "https://github.com/siyk-lgtm/medical-ai-histopathology"
+doi: "10.5281/zenodo.24690977"
+url: "https://doi.org/10.5281/zenodo.24690977"
 license: MIT
-version: 1.0.0
+version: 1.0.1
 date-released: 2026-11-30
